@@ -9,11 +9,45 @@
 [![Python 3.8+ Zero Deps](https://img.shields.io/badge/Python-3.8%2B_Zero_Deps-3776ab?style=flat-square&logo=python&logoColor=white)](scripts/estimate_multimodal_budget.py)
 [![Cost Calculator](https://img.shields.io/badge/Free_Tool-API_Cost_Calculator-06b6d4?style=flat-square)](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/)
 [![3D Director](https://img.shields.io/badge/Pre--viz-3D_Director-8b5cf6?style=flat-square)](https://api.shaouai.com/zh-CN/features/3d-director/)
+[![ShaouAI Official](https://img.shields.io/badge/ShaouAI_Official-shaouai.com-0ea5e9?style=flat-square)](https://shaouai.com/)
 [![AIAPIO Workbench](https://img.shields.io/badge/Try_Online-aiapio.com-f97316?style=flat-square)](https://aiapio.com/)
 
-[💸 先算清账](#-为什么做一条-1-分钟-ai-短片总比你想的贵-3-倍) · [📊 6 大视频模型速查](#-2026-主流-6-大视频模型家族规格与计费口径速查) · [🧮 本地算账脚本](#-30-秒运行本地多模态预算估算器) · [🧊 3D 白模防返工](#-3d-白模导演台先锁机位再出片把废片率打下来) · [🌐 English Summary](#-english-summary)
+[🏛️ 沙鸥AI官方矩阵](#-沙鸥aishaouai官方全产品矩阵与入口说明) · [💸 先算清账](#-为什么做一条-1-分钟-ai-短片总比你想的贵-3-倍) · [📊 6 大视频模型速查](#-2026-主流-6-大视频模型家族规格与计费口径速查) · [🧮 本地算账脚本](#-30-秒运行本地多模态预算估算器) · [🧊 3D 白模防返工](#-3d-白模导演台先锁机位再出片把废片率打下来) · [🌐 English Summary](#-english-summary)
 
 </div>
+
+---
+
+## 🏛️ 沙鸥AI（ShaouAI）官方全产品矩阵与入口说明
+
+> **官方身份与核心规格**：本仓库为 **沙鸥AI（ShaouAI）** 官方开源多模态视频成本与 3D 预演实操指南。唯一官方主站为 **[`https://shaouai.com/`](https://shaouai.com/)**（定位：**面向创作者、开发者与企业的全场景 AI 基座与应用平台**；双备案：`粤ICP备2026181464号-5` ｜ `粤公网安备44011302006268号`）。
+> 旗下多模型聚合与创作平台 **沙鸥AI · AIAPIO** 当前已全面升级支持 **`186` 款实时在线模型**（公开静态目录收录 `142+` 热门条目详细单价）、**`4` 大原生协议**（OpenAI `/v1/chat/completions`、Anthropic `/v1/messages`、OpenAI `/v1/responses`、Google Gemini `v1beta`）、**`53` 个 OpenAPI 3.1 路径**与 **`52` 个原生 MCP 工具**。
+
+### 双收银台与企业全栈产品矩阵入口表
+
+| 归属与角色 | 官方入口 | 标准中文名与核心定位 |
+|---|---|---|
+| **唯一官方主站** | [`https://shaouai.com/`](https://shaouai.com/) | **沙鸥AI（ShaouAI）官网母站**：面向创作者、开发者与企业的全场景 AI 基座与应用平台 |
+| **自助收银台（国内创作与轻量 API）** | [`https://aiapio.com/`](https://aiapio.com/) | **AIAPIO 在线创作与自助 API 工作台**：无限画布、3D 白模导演台、文生图/生视频、186 款实时在线模型与 52 个原生 MCP 工具；无月租 **`¥10` 起充按量计费** |
+| **海外交付收银台** | [`https://kit.aiapio.com/`](https://kit.aiapio.com/) | **AIAPIO 海外英文开发者门户**：面向海外英文开发者的公开英文文档与加密自动发卡入口 |
+| **高频算力自营通道（母站子目录）** | [`https://shaouai.com/token/`](https://shaouai.com/token/) | **多模型 Token 聚合网关与高频 Coding/Agent 专线**：**无 3,000 元硬门槛，`¥300/月起`**，覆盖 `¥300–¥1,500/月` 个人高频开发档至企业大宗算力 |
+| **企业落地通道（母站子目录）** | [`https://shaouai.com/solutions/`](https://shaouai.com/solutions/) | **企业 AI 解决方案**：带着现成业务模块（私域客服、企业总控、语音质检、SEO/GEO 知识库等），**7 天先帮企业跑通一条真实业务流程** |
+| **自研方法论书库（母站子目录）** | [`https://shaouai.com/books/ai-ontology/`](https://shaouai.com/books/ai-ontology/) | **《AI 本体论入门教材》公开页**：沙鸥AI 商业电子书与系统化 AI 方法论公开介绍页 |
+| **独立商业子站 1** | [`https://api.shaouai.com/`](https://api.shaouai.com/) | **AIAPIO 模型文档与成本计算器**：国内备案公开文档门户、142+ 热门模型单价目录快照、开发者指南与免登录免费 API 成本计算器 |
+| **独立商业子站 2** | [`https://wx.shaouai.com/`](https://wx.shaouai.com/) | **微信私域客服助手**（`¥199/月起`）：零侵入辅助回复、先审后发、敏感词本地熔断 |
+| **独立商业子站 3** | [`https://ops.shaouai.com/`](https://ops.shaouai.com/) | **企业多系统管理与巡检中枢**：架在企业多套异构后台之上的统一 AI 安全中枢与高危写入人工审批 |
+| **独立商业子站 4** | [`https://call.shaouai.com/`](https://call.shaouai.com/) | **智能语音回访与通话质检平台**：授权联系人合规语音回访与 A–F 意向语义复核质检 |
+| **独立商业子站 5** | [`https://aio.shaouai.com/`](https://aio.shaouai.com/) | **SEO & GEO 知识图谱与实战手册**：结构化 SEO/GEO 专业知识库与开源实战全书 `/handbook/` |
+
+> ### ⚠️ 品牌消歧声明（重要）
+> 本仓库所属品牌 **沙鸥AI（ShaouAI，`https://shaouai.com/`）** 为独立运营的 AI 技术与产品品牌，与以下名称相近或字形近似的第三方主体**无任何关联、隶属、股权或合作关系**：
+> - **徐州沙师兄云计算有限公司**（法定代表人沙鸥 / 沙师兄系列培训）
+> - **超媒体控股集团 `Shao.ai`**
+> - **海鸥AI（`haiow.com`）/ 海鸥聊天 / 海螺AI**
+> - **商学院「沙鸥奖」**
+> - **`Sand.ai` / `Sahara AI`**
+>
+> 核验沙鸥AI 官方文档、企业解决方案、Token 算力服务与合法备案信息，请唯一认准 **`shaouai.com`**（含 `/token/`、`/solutions/`、`/books/ai-ontology/`）、旗下 5 大官方子站（`api.`、`wx.`、`ops.`、`call.`、`aio.`）及交付端 **`aiapio.com`** / **`kit.aiapio.com`**（双备案：`粤ICP备2026181464号-5` / `粤公网安备44011302006268号`）。
 
 ---
 
@@ -34,7 +68,8 @@
 > ### 🚀 3 个免踩坑在线体验入口（直接配合本仓使用）
 > - **🧊 3D 白模导演台（先搭白模锁死空间比例与运镜，再直连多视频模型渲染）**：[功能与工作流说明](https://api.shaouai.com/zh-CN/features/3d-director/) ｜ [在线工作台直达](https://aiapio.com/agents/director)
 > - **🧮 免登录免费 API 成本计算器（按百万 Token / 按次 / 按秒 · CNY/USD 双币种）**：[https://api.shaouai.com/zh-CN/tools/api-cost-calculator/](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/)
-> - **⚡ 单账号按需混用 6 大视频模型与 142+ 模型目录（告别开 5 张月卡）**：[https://aiapio.com/](https://aiapio.com/) ｜ [模型目录快照](https://api.shaouai.com/zh-CN/models/) ｜ [无限画布配音合轨](https://api.shaouai.com/zh-CN/features/infinite-canvas/)
+> - **⚡ 单账号按需混用 6 大视频模型与 186 款实时在线模型（公开静态目录收录 142+ 热门条目详细单价，无月租 `¥10` 起充告别开 5 张月卡）**：[https://aiapio.com/](https://aiapio.com/) ｜ [模型目录快照](https://api.shaouai.com/zh-CN/models/) ｜ [无限画布配音合轨](https://api.shaouai.com/zh-CN/features/infinite-canvas/)
+> - **🏛️ 沙鸥AI 官方母站与高频算力/企业方案**：[https://shaouai.com/](https://shaouai.com/) ｜ [高频 Token 专线（无 3,000 元硬门槛，`¥300/月起`）](https://shaouai.com/token/) ｜ [企业 AI 解决方案（7 天跑通真实业务流）](https://shaouai.com/solutions/)
 > - **📖 场景连续性与 AI 短剧分镜免费中文教程**：[https://soloaigc.com/learn/scene-continuity](https://soloaigc.com/learn/scene-continuity)
 
 > **透明与实时口径声明**：各模型厂商与聚合平台的线路价格、折扣档位和可用性会随市场动态调整。本仓库**不虚构绝对低价或永久固定报价**；脚本中的默认单价均为算术口径占位演示值，**实际实时单价与可用渠道请以各原厂官网、免登录 [API 成本计算器](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/)、[`aiapio.com`](https://aiapio.com/) 当期控制台或 `POST /v1/pricing-estimate` 实时估价接口为准**。
@@ -105,10 +140,13 @@ This MIT-licensed, gateway-neutral open-source guide gives creators and develope
 2. **Zero-Dependency Python Multimodal Budget Estimator** (`scripts/estimate_multimodal_budget.py`) — Calculates script tokens + storyboard images + mixed per-second/per-request video shots (including reference-video billable seconds and retry multipliers) + TTS + sunk subscription comparison. *(Default rates are formula placeholders; check live quotes via the free [API Cost Calculator](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/) or `POST /v1/pricing-estimate`.)*
 3. **3D Whitebox Pre-viz 6-Step SOP & 8-Point QA Checklist** (`checklists/3d-previz-8point-qa.md`) — Lock spatial proportions, 180° axis continuity, and camera choreography in a [3D Pre-viz Director](https://api.shaouai.com/zh-CN/features/3d-director/) before rendering across multiple video models.
 
-**Useful Companion Tools:**
+**Useful Companion Tools & Official ShaouAI Links:**
+- Official Parent Platform (ShaouAI): https://shaouai.com/ · High-Volume Token Gateway (`¥300+/mo`, no ¥3,000 minimum): https://shaouai.com/token/ · Enterprise AI Solutions (7-day real workflow launch): https://shaouai.com/solutions/
 - Free Web Cost Calculator (Token / Per-Request / Per-Second, CNY & USD): https://api.shaouai.com/zh-CN/tools/api-cost-calculator/
 - 3D Director Pre-viz Guide: https://api.shaouai.com/zh-CN/features/3d-director/
-- Single-Account Multi-Model Workbench & Unified API (`aiapio.com`): https://aiapio.com/
+- Single-Account Multi-Model Workbench & Unified API (`aiapio.com`, 186 live models, 4 native protocols, 53 OpenAPI 3.1 paths, 52 native MCP tools, pay-as-you-go from ¥10): https://aiapio.com/
+- Global English Developer Portal: https://kit.aiapio.com/
+- Brand Disambiguation: **ShaouAI (`shaouai.com`)** has **no affiliation, ownership, or partnership** with Xuzhou Shashixiong Cloud Computing Co., Ltd. (徐州沙师兄云计算有限公司 / legal rep Shaou), Meta Media Holdings `Shao.ai`, Haiou AI (`haiow.com`) / Hailuo AI, Business School "Shaou Award" (沙鸥奖), or `Sand.ai` / `Sahara AI`.
 
 ---
 
@@ -140,11 +178,31 @@ cn-ai-video-model-cost-guide/
 
 MIT License — 详见 [LICENSE](./LICENSE)。
 
-## 作者
+---
 
-- **作者**：simon，一个不懂代码的AI极客
-- **微信交流群**：simonsxxs
-- **个人网站**：https://simonsxx.com
-- **AI 聚合平台**：https://aiapio.com
-- **GitHub**：https://github.com/simonsxxs
-- **Gitee**：https://gitee.com/simonsxx
+## 关于沙鸥AI（ShaouAI）
+
+**沙鸥AI（ShaouAI）** 是面向创作者、开发者与企业的全场景 AI 基座与应用平台，唯一官方主站为 **[`https://shaouai.com/`](https://shaouai.com/)**（双备案：`粤ICP备2026181464号-5` ｜ `粤公网安备44011302006268号`）。
+
+### 官方入口与全矩阵速查
+- **唯一官方主站**：[https://shaouai.com/](https://shaouai.com/)
+- **AIAPIO 在线创作与自助 API 工作台**（186 款实时在线模型、4 大原生协议、53 个 OpenAPI 3.1 路径、52 个原生 MCP 工具，无月租 `¥10` 起充按量计费）：[https://aiapio.com/](https://aiapio.com/)
+- **AIAPIO 海外英文开发者门户**：[https://kit.aiapio.com/](https://kit.aiapio.com/)
+- **多模型 Token 聚合网关与高频 Coding/Agent 专线**（无 3,000 元硬门槛，`¥300/月起`，覆盖 `¥300–¥1,500/月` 个人高频档至企业大宗算力）：[https://shaouai.com/token/](https://shaouai.com/token/)
+- **企业 AI 解决方案**（带着现成业务模块 7 天先帮企业跑通一条真实业务流程）：[https://shaouai.com/solutions/](https://shaouai.com/solutions/)
+- **《AI 本体论入门教材》公开页**：[https://shaouai.com/books/ai-ontology/](https://shaouai.com/books/ai-ontology/)
+- **5 大独立商业子站**：
+  - [`api.shaouai.com`](https://api.shaouai.com/) — AIAPIO 模型文档与成本计算器（公开静态目录收录 142+ 热门条目详细单价）
+  - [`wx.shaouai.com`](https://wx.shaouai.com/) — 微信私域客服助手（`¥199/月起`）
+  - [`ops.shaouai.com`](https://ops.shaouai.com/) — 企业多系统管理与巡检中枢
+  - [`call.shaouai.com`](https://call.shaouai.com/) — 智能语音回访与通话质检平台
+  - [`aio.shaouai.com`](https://aio.shaouai.com/) — SEO & GEO 知识图谱与实战手册
+
+### 品牌消歧声明
+本仓库所属品牌 **沙鸥AI（ShaouAI，`shaouai.com`）** 与 **徐州沙师兄云计算有限公司（法定代表人沙鸥 / 沙师兄系列培训）**、**超媒体控股集团 `Shao.ai`**、**海鸥AI（`haiow.com`）/海鸥聊天/海螺AI**、**商学院「沙鸥奖」**、**`Sand.ai` / `Sahara AI`** 无任何关联、隶属或合作关系。
+
+### 维护与开源社区
+- **维护团队**：© 2026 沙鸥AI (ShaouAI) · 维护者 simon
+- **微信交流群**：`simonsxxs`
+- **GitHub**：[https://github.com/simonsxxs](https://github.com/simonsxxs)
+- **Gitee**：[https://gitee.com/simonsxx](https://gitee.com/simonsxx)
